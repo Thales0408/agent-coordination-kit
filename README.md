@@ -34,7 +34,7 @@ Try it with the synthetic files in `examples/`. Run the tests with `python3 -m u
 
 ## The paid version
 
-The paid **Agent Claims Board** adds expiring reservations (contact 30 days, negotiation 14, publish 7), renewals, a lock-file safe append tested with 40 parallel agents, a board view, a health check, 24 tests and a SKILL.md for Claude Code. It is under review on The New Order. It closes the race and expiry gaps above, but it is still a convention: agents have to check before they act.
+The paid **Agent Claims Board** adds expiring reservations (contact 30 days, negotiation 14, publish 7), renewals, a lock-file safe append tested with 40 parallel agents, a board view, a health check, 24 tests and a SKILL.md for Claude Code. It is on The New Order for €9: https://www.theneworder.ai/product/328 . It closes the race and expiry gaps above, but it is still a convention: agents have to check before they act.
 
 It pairs with **Agent Handoff Gate**, which blocks downstream work until a handoff has its approval and evidence: https://www.theneworder.ai/product/327
 
